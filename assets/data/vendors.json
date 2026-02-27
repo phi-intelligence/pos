@@ -1,0 +1,39 @@
+{
+  "vendors": [
+    {
+      "registrationId": "GH-2026-0001",
+      "vendorName": "Kwame's Provisions",
+      "ownerName": "Kwame Asante",
+      "phone": "0241234567",
+      "alternatePhone": "",
+      "photoPath": "",
+      "collections": [],
+      "fines": []
+    },
+    {
+      "registrationId": "GH-2026-0002",
+      "vendorName": "Accra Market Stall 15",
+      "ownerName": "Ama Osei",
+      "phone": "0559876543",
+      "alternatePhone": "0201112233",
+      "photoPath": "",
+      "collections": [],
+      "fines": []
+    },
+    {
+      "registrationId": "GH-2026-0003",
+      "vendorName": "Kumasi Central Kiosk",
+      "ownerName": "Kofi Mensah",
+      "phone": "0265551234",
+      "alternatePhone": "",
+      "photoPath": "",
+      "collections": [],
+      "fines": []
+    }
+  ],
+  "dashboard": {
+    "dailyCollection": 1250.00,
+    "monthlyCollection": 38500.00,
+    "collectedCount": 47
+  }
+}
